@@ -1,0 +1,3 @@
+Ticket ID,Name,Email,Issue Type,Priority,Description,Timestamp,reason
+3,Bob Smith,bobexample.com,software,Low,Installation issue,2026-03-10 12:00,Invalid email
+5,John Doe,john@example.com,wifi,High,Wifi not working again,2026-03-10 15:00,Duplicate ticket
